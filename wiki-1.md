@@ -22,4 +22,4 @@ Ook heb ik een map genaamd images en een map genaamd style aangemaakt voor mijn 
 
 ### Testen
 
-Voor het testen had ik npm start gedaan in de terminal in mijn editor en me code getest in de browser. Ik had geen problemen gevonden
+Voor het testen had ik npm start gedaan in de terminal in mijn editor en me code getest in de browser. Ik had geen problemen gevonden.

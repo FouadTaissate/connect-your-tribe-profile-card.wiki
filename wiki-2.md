@@ -38,3 +38,17 @@ Hier staat ook dat ik de /views map waar mijn EJS bestanden in staan heb doorgeg
 
 Ik heb hier vervolgens een route gemaakt naar '/' en die zoekt dan de index.ejs bestand in de map /views doordat ik EJS ingesteld heb als template engine. Als deze route dus wordt opgeroepen dan moet de index gerendert worden en bij het renderen moet de data van de api meegegeven worden. 
 
+# Integreren
+Voor het integreren van het project heb ik gebruik gemaakt van github desktop en de cyclic app. Dankzij de cyclic app heb ik mijn site live kunnen zetten en is deze te vinden via deze link: [https://difficult-elk-garment.cyclic.app/](https://difficult-elk-garment.cyclic.app/).
+
+# Testen
+Voor het testen van mijn visitekaartje heb ik een lighthouse test gedaan en html validator gebruikt:
+![image](https://github.com/FouadTaissate/connect-your-tribe-profile-card/assets/112860051/16d80238-7fc7-47da-a4f3-0ca338b3d18d)
+
+Ik heb zo te zien geen alt op mijn img wat dus de site minder toegankelijk maakt en een te lage contrast ratio op mijn knop wat het lezen moeilijker maakt.
+![image](https://github.com/FouadTaissate/connect-your-tribe-profile-card/assets/112860051/f43301ee-c835-4a50-827a-7093d00a65e8)
+
+Bij de html validator krijg ik als enige error dat er geen alt attribuut zit en voor de rest alleen maar info of warnings over me website.
+![image](https://github.com/FouadTaissate/connect-your-tribe-profile-card/assets/112860051/36ebb3ef-d1a9-4e7c-aed4-c41a9d925106)
+![image](https://github.com/FouadTaissate/connect-your-tribe-profile-card/assets/112860051/fdee6964-1024-4666-84b0-6b9b6a946381)
+
